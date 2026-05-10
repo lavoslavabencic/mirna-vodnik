@@ -1,0 +1,19 @@
+{
+  "name": "Mirna — vodene vaje",
+  "short_name": "Mirna",
+  "description": "Vodene vaje v slovenščini za dihanje, sprostitev, talna sidrišča, varni prostor, beležko in opomnike.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#3e6b5c",
+  "lang": "sl-SI",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
